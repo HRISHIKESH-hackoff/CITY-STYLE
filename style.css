@@ -230,7 +230,7 @@ header {
 
 @keyframes scroll {
   to {
-    transform: translateX(calc(-50% - 4rem));
+    transform: translateX(calc(100% - 8rem));
   }
 }
 
@@ -699,4 +699,5 @@ footer {
 
 .social-links{
   text-align: center;
+
 }
